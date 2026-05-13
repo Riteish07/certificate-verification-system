@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NOC26CS81S450500721.pdf</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background:#f2f2f2;
+    font-family:Arial;
+}
+
+.container{
+
+    width:850px;
+    margin:40px auto;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+.top{
+
+    background:#b71c1c;
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.content{
+
+    padding:40px;
+}
+
+.title{
+
+    color:green;
+    font-size:35px;
+    font-weight:bold;
+    text-align:center;
+}
+
+.name{
+
+    margin-top:30px;
+    text-align:center;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.info{
+
+    margin-top:40px;
+    font-size:22px;
+    line-height:2;
+}
+
+.label{
+    font-weight:bold;
+}
+
+.download{
+
+    display:block;
+    width:300px;
+    margin:40px auto;
+    text-align:center;
+    background:#1565c0;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    border-radius:10px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.download:hover{
+    background:#0d47a1;
+}
+
+.footer{
+
+    background:#eeeeee;
+    text-align:center;
+    padding:20px;
+    font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top">
+        NPTEL Certificate Verification
+    </div>
+
+    <div class="content">
+
+        <div class="title">
+            ✅ Certificate Verified
+        </div>
+
+        <div class="name">
+            {{ data.name }}
+        </div>
+
+        <div class="info">
+
+            <div>
+                <span class="label">Course:</span>
+                {{ data.course }}
+            </div>
+
+            <div>
+                <span class="label">Final Score:</span>
+                {{ data.score }}
+            </div>
+
+            <div>
+                <span class="label">Assignment Score:</span>
+                {{ data.assignment }}
+            </div>
+
+            <div>
+                <span class="label">Exam Score:</span>
+                {{ data.exam }}
+            </div>
+
+            <div>
+                <span class="label">Duration:</span>
+                {{ data.duration }}
+            </div>
+
+            <div>
+                <span class="label">Certificate ID:</span>
+                {{ cert_id }}
+            </div>
+
+        </div>
+
+        <a class="download"
+           href="/certificates/{{ data.pdf }}">
+           Download Certificate
+        </a>
+
+    </div>
+
+    <div class="footer">
+        IIT Madras | NPTEL Online Certification
+    </div>
+
+</div>
+
+</body>
+</html>
